@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="CSS/cart.css">
+    <title>Cart</title>
+</head>
+<body>
+        <!-- nav section -->
+        <nav class="nav">
+            <div>
+                <h1>Products Shop</h1>
+            </div>
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li>
+                    <a target="_blank" href="Products.html" class="nav-link">Products</a>
+                </li>
+                <li>
+                    <a target="_blank" href="Cart.html" class="nav-link">View Cart</a>
+                </li>
+                <li>
+                    <a target="_blank" href="Contact.html" class="nav-link">Contact US</a>
+                </li>
+            </ul>
+        </nav>
+    <h1 class="mb-4">Your Cart</h1>
+
+    <table class="table table-bordered text-center">
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Remove</th>
+            </tr>
+        </thead>
+        <tbody id="cart-body"></tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="text-end"><strong>Grand Total:</strong></td>
+                <td id="grand-total">0</td>
+                <td></td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <!-- buttons -->
+     <button class="btn-check"><a href="Login.html">Check Out</a></button>
+
+<!-- footer -->
+<section class="last-section section">
+    <div class="big-div">
+        <div class="child1 child">
+            <h4 class="head-title">About us</h4>
+            <p class="last-parag">
+                I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur. I am
+                text block. Click
+                edit button to change this text. Lorem ipsum dolor sit amet, consectetur.
+            </p>
+            <br>
+            <p class="last-parag">
+                We are the champions! We are the most amazing theme of all time, yeah.
+            </p>
+        </div>
+        <div class="child2 child">
+            <h4 class="head-title">Why we are special?</h4>
+            <ol class="info-list">
+                <li class="last-p">Our magical recipe.</li>
+                <li class="last-p">We care about environment.</li>
+                <li class="last-p">We are trusted by hundreds of clients.</li>
+                <li class="last-p">Social media loves us!</li>
+                <li class="last-p">This list is super easy to create.</li>
+            </ol>
+        </div>
+        <div class="child3 child">
+            <h4 class="head-title">Opening Hours</h4>
+            <ol class="info-list">
+                <li class="last-p">Monday 10AM - 9PM</li>
+                <li class="last-p">Tuesday 10AM - 9PM</li>
+                <li class="last-p">Wednesday 10AM - 9PM</li>
+                <li class="last-p">Thursday 10AM - 10PM</li>
+                <li class="last-p">Friday 10AM - 10PM</li>
+                <li class="last-p">Weekends 10AM - 11PM</li>
+            </ol>
+        </div>
+        <div class="child4 child">
+            <h4 class="head-title">Contact Details</h4>
+            <ul>
+                <li class="info-l"><i class="fas fa-map-marker-alt info-icons"></i>Manchester Road 123-78B, Silictown
+                    7854MD, Great Country</li>
+                <li class="info-l"><i class="fas fa-phone info-icons"></i>+46 123 456 789</li>
+                <li class="info-l"><i class="fas fa-envelope info-icons"></i><a class="info-link"
+                        href="#email">hello@sitename.com</a></li>
+                <li class="info-l"><i class="fas fa-globe info-icons"></i><a class="info-link"
+                        href="#link sitename">http://www.sitename.com</a></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<div class="footer-bottom">
+    <p class="paragraph">© 2017 Product-shop. All rights reserved.</p>
+</div>
+
+
+    <script src="JS/script.js"></script>
+
+</body>
+</html>
